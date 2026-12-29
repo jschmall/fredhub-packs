@@ -7,20 +7,24 @@ Thank you for your help. This guide shows how to make a pack, do a check of it, 
 **A pack can show where you live.** The line passes near your receiver, and each signal site has a position. Your account name is also public.
 
 - Give a long line, or several lines. Five sites around a house tell more than a long line.
+- A pack with only the sites that you heard shows the range of your receiver.
 - If you are not sure, do not send the pack.
 - You cannot take a pack back. Copies of a public file can stay on the internet after you delete it.
 
 ## Permitted sources
 
-Use only data that you can give to others with the ODbL license.
+Use only data that you can give to others with the ODbL license. If the table tells you to ask first,
+[open an issue](https://github.com/jschmall/fredhub-packs/issues/new) before you send the pack.
 
 | Source | Permitted? | Condition |
 |---|---|---|
 | [FRA crossing inventory](https://data.transportation.gov/d/m2f8-22s6) | Yes | It is in the public domain. Name it as the source |
 | [NTAD rail network](https://geodata.bts.gov/) of the US government | Yes | Name it as the source |
+| [FRA rail mileposts, NTAD copy](https://geodata.bts.gov/datasets/e5e58263abd04ece8ec87a038d5f057c) | Yes | Use this copy. Its page says that it is a work of the US government for unrestricted public use. Name it as the source |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Yes | Name it as the source. The pack must have the ODbL license and the text "© OpenStreetMap contributors" |
 | Your own observations | Yes | Examples are a sign that you saw from a public place, and the order of the signals behind a train. Do not go on railroad property |
-| Other public data | Ask first | Find its license, and put a link to it in your issue. "Public" does not always mean "free to use". The FRA milepost points are an example: their page names no license |
+| Attachments of an FCC application | Ask first | The applicant writes these files, not the US government. Put the file number, a link to the attachment and its conditions of use in your issue |
+| Other public data | Ask first | Find its license, and put a link to it in your issue. "Public" does not always mean "free to use" |
 | Files of ATCS Monitor, and layouts made for it | **No** | Only with the written permission of the authors |
 | Timetables, track charts and lists of a railroad | **No** | Only with the written permission of the railroad |
 | Tables of ITCMon | **No** | Their license is not known |
@@ -44,7 +48,10 @@ You need Python 3 and a copy of [fredhub](https://github.com/jschmall/fredhub). 
    ```
 
 5. If the script shows an error, correct the two files and do step 4 again. The script writes no file if there is an error.
-6. Read each warning. Correct the data, or write in your issue why the data is correct.
+6. If the script shows that the mileposts are not in the order of the group numbers, compare them with your sources. If they are correct, add the option `--any-order`.
+7. Read each warning. Correct the data, or write in your issue why the data is correct.
+
+You can make a pack without directions. Then do not use the option `--lines`.
 
 The license is always `ODbL-1.0`. The [fredhub guide](https://github.com/jschmall/fredhub/blob/main/docs/line-data.md#make-a-data-pack) explains all options.
 
@@ -54,6 +61,8 @@ Each value has a confidence:
 
 - `confirmed`: you saw it at the place on two days, two persons saw it, or a public document shows it.
 - `inferred`: you calculated it, or you found it from the order of events.
+
+The position of a radio site is not always the position of the signal. If your source gives only the radio site, use `inferred`.
 
 Two persons who used the same source are one source. If you are not sure, use `inferred`.
 
@@ -75,7 +84,7 @@ It cannot find all private text, and it cannot know if a position is true.
 ## Send the pack
 
 1. Give the file the name `<railroad>-<line>.json`. For railroad 999 and line 1, the name is `999-1.json`.
-2. Open an issue in this repository on GitHub, and attach the file.
+2. [Open an issue](https://github.com/jschmall/fredhub-packs/issues/new) in this repository on GitHub, and attach the file.
 3. Write these items in the issue:
    - the sources that you used
    - how you know the confirmed values

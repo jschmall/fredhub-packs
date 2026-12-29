@@ -2,8 +2,8 @@
 
 Rail data packs for [fredhub](https://github.com/jschmall/fredhub).
 
-A data pack is one JSON file for one railroad line. It gives the signal sites their names, mileposts and positions, and it gives the line its directions.
-With the pack of a line, fredhub shows this data and you do not make the files yourself.
+A data pack is one JSON file for one railroad line. It can give the names, mileposts and positions of the signal sites, and the directions of the line.
+With the pack of a line, fredhub shows this data and you do not make the files yourself. A pack does not have the meaning of the signal codes.
 
 **There are no packs here yet.**
 
