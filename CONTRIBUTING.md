@@ -23,7 +23,7 @@ Use only data that you can give to others with the ODbL license. If the table te
 | [FRA rail mileposts, NTAD copy](https://geodata.bts.gov/datasets/e5e58263abd04ece8ec87a038d5f057c) | Yes | Use this copy. Its page says that it is a work of the US government for unrestricted public use. Name it as the source |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | Yes | Name it as the source. The pack must have the ODbL license and the text "© OpenStreetMap contributors" |
 | Your own observations | Yes | Examples are a sign that you saw from a public place, and the order of the signals behind a train. Do not go on railroad property |
-| Attachments of an FCC application | Ask first | The applicant writes these files, not the US government. Put the file number, a link to the attachment and its conditions of use in your issue |
+| Attachments of an FCC application | Site facts only | You can use coordinates, city names and site numbers. Do not use the file, its text or its maps. The applicant writes these files, not the US government. Read [Facts from an FCC attachment](#facts-from-an-fcc-attachment) first |
 | Other public data | Ask first | Find its license, and put a link to it in your issue. "Public" does not always mean "free to use" |
 | Files of ATCS Monitor, and layouts made for it | **No** | Only with the written permission of the authors |
 | Timetables, track charts and lists of a railroad | **No** | Only with the written permission of the railroad |
@@ -31,6 +31,16 @@ Use only data that you can give to others with the ODbL license. If the table te
 | Commercial maps, for example Google Maps | **No** | Their conditions do not permit it |
 
 Do not copy a value from a source with **No**, also if you type it yourself. If you have a permission, put it in your issue.
+
+### Facts from an FCC attachment
+
+1. Open the attachment and read it. If it has a copyright or confidentiality notice, do not use it. [Open an issue](https://github.com/jschmall/fredhub-packs/issues/new).
+2. Take only the facts for the sites of your line.
+3. Name the applicant and the FCC file number as the source in the pack.
+4. Put a link to the attachment in your issue. Write that you found no notice.
+5. Use `inferred` for the positions, and for the match between a site in the attachment and a number that you received.
+
+Do not attach the file of the applicant to your issue.
 
 ## Make the pack
 
